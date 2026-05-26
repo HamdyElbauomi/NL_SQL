@@ -1,6 +1,6 @@
 # NL-SQL — Natural Language Database Interface
 
-A production-ready web application that lets users query their PostgreSQL database using plain English. Powered by Claude (Anthropic), built with FastAPI + Next.js.
+A production-ready web application that lets users query their PostgreSQL database using plain English. Powered by  built with FastAPI + Next.js.
 
 ---
 
